@@ -35,7 +35,3 @@ También puedes usar la extensión **Live Server** de Visual Studio Code para ve
 - Aplicar estilos mediante hojas CSS.
 - Organizar correctamente archivos y recursos.
 - Crear una página web adaptable y visualmente clara.
-
-## Autor
-
-Proyecto creado con fines educativos dentro del curso de Coderhouse.
