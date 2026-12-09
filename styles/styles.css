@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* -----FUENTES-----
+font-family: "Fredoka", sans-serif;
+font-family: "Inter", sans-serif; */
+
+ html {
+    font-size: 62.5%;
+ }
+ /* -----ENCABEZADO----- */
+.encabezado {
+    background-color: #3F2A1E;
+}
+.encabezado-nombre {
+    font-family: "Fredoka", sans-serif;
+    color: #FCF6DD;
+    font-weight: bold;
+}
+/* -----TITULOS----- */
+.titulo-principal, .titulo-seccion, .tarjeta-titulo {
+    font-family: "Fredoka", sans-serif;
+}
+/* -----TITULOS DE PÁGINA Y SECCIÓN----- */
+.titulo-principal { /* h1 */
+    font-size: 4rem;
+    font-weight: 700;
+}
+.titulo-seccion { /* h2 */
+    font-size: 3rem;
+    font-weight: 600;
+}
+/* -----TITULOS DE TARJETAS----- */
+.tarjeta-titulo { /* h3 */
+    font-size: 2rem;
+    font-weight: 500;
+    color: #DE2E22;
+}
+/* -----NAVEGACIÓN----- */
+.menu-lista {
+    list-style: none;
+}
+.menu-enlace {
+    color: #FCF6DD;
+    text-decoration: none;
+}
+/* -----CUERPO----- */
+body {
+    background-color: #FCF6DD;
+    font-family: "Inter", sans-serif;
+    font-size: 1.6rem;
+    color: #3F2A1E;
+}
+.figura-leyenda {
+    font-style: italic;
+    font-size: 1.4rem;
+}
+a {
+    color: #DE2E22;
+}
+/* -----PIE DE PÁGINA----- */
+.pie {
+    background-color: #3F2A1E;
+    color: #FCF6DD;
+}
+.pie-redes {
+    list-style: none;
+}
+.pie-enlace {
+    color: #FCF6DD;
+    text-decoration: none;
+}
